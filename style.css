@@ -219,9 +219,67 @@ footer{
         padding: 39px 410px;
         color: #424242;
 }
+.hidden{
+    display: none!important;
+}
 @media screen and (max-width:576px){
     .navbar,.nav-links{
         flex-direction: column;
-       
     }
+    ul{
+        text-align: center;
+    }
+    .nav-link{
+        font-size: 1.7rem;
+        margin-bottom: 2px;
+    }
+    .banner-content {
+   width: 90%;
+    margin: 102px auto 0px;
+    text-align: center;
+}
+.banner img {
+   padding: 0px 10px;
+}
+.flex-container {
+    flex-direction: column;
+}
+.team-img-container {
+ display: block;
+margin: 0 15%;
+}
+.experience-content {
+    width: 90%;
+}
+.experience-img {
+  width: 90%;
+}
+.experience-img img{
+  width: 100%;
+}
+.team-content {
+    text-align: center;
+}
+.fact-heading {
+    text-align: center;
+}
+.fact-card-container {
+    gap: 20px;
+    align-items: center;
+}
+.exhead{
+    display: contents;
+}
+.sponsor-img-container {
+    align-items: center;
+    gap: 20px;
+
+}
+.sponsor-img-container img{
+    width: 30%;
+}
+footer{
+    padding: 20px 30px;
+    text-align: center;
+}
 }
